@@ -20,6 +20,12 @@ public class PasswordTest {
 
         assert driver.getCurrentUrl().equals("https://www.saucedemo.com/");
 
+        try {
+            Thread.sleep(5000);
+        } catch (InterruptedException e) {
+            e.printStackTrace();
+        }
+
         driver.quit();
     }
 }
